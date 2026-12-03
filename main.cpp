@@ -13,14 +13,6 @@ void cube_value() {
     (void)cube;
 }
 
-void sum_odds() {
-    int acc = 0;
-    for (int i = 1; i <= 10; ++i) {
-        if (i % 2 != 0) acc += i;
-    }
-    (void)acc;
-}
-
 void text_contains() {
     std::string text = "hidden harbor";
     std::string part = "harbor";
@@ -36,19 +28,14 @@ void text_contains() {
 }
 
 extern "C" int gentle_prism();
+extern "C" void quiet_kite();
 extern "C" void prime_haven();
-extern "C" void silver_summit();
-extern "C" void sable_thicket();
-extern "C" void sable_crescent();
 
 int main() {
     bit_flip();
     cube_value();
-    sum_odds();
     text_contains();
+    quiet_kite();
     prime_haven();
-    silver_summit();
-    sable_thicket();
-    sable_crescent();
     return gentle_prism();
 }
